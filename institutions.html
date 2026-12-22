@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colleges | Aryaman Group of Institutions</title>
+
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f3d7a;
+      --primary-dark: #071d3a;
+      --primary-soft: #e0ecff;
+      --accent: #f59e0b;
+      --whatsapp: #16a34a;
+      --bg-page: #eef2f7;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+    }
+
+    .bg-primary-var { background-color: var(--primary); }
+    .bg-primary-dark-var { background-color: var(--primary-dark); }
+    .bg-primary-soft-var { background-color: var(--primary-soft); }
+    .text-primary-var { color: var(--primary); }
+    .bg-wa-var { background-color: var(--whatsapp); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="pb-14 md:pb-0 antialiased">
+
+  <!-- Ultra-Compact Top Strip -->
+  <div class="bg-primary-dark-var text-slate-200 text-[10px] sm:text-xs py-1.5 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="truncate"><i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>Patna & Nalanda</span>
+        <a href="mailto:shankars07542@gmail.com" class="hidden sm:inline hover:text-amber-300">
+          <i class="bi bi-envelope-fill text-amber-400 mr-1"></i>shankars07542@gmail.com
+        </a>
+      </div>
+      <a href="tel:+916207918335" class="font-bold text-amber-300 shrink-0">
+        <i class="bi bi-telephone-fill mr-1"></i>+91 6207918335
+      </a>
+    </div>
+  </div>
+
+  <!-- Sleek Header -->
+  <header class="bg-white/95 backdrop-blur border-b border-slate-200/80 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-12 sm:h-14 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 min-w-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-br from-[#0f3d7a] to-[#2563eb] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0 shadow-sm">
+          NC
+        </div>
+        <div class="min-w-0">
+          <div class="font-extrabold text-xs sm:text-base text-primary-var truncate leading-tight">Nalanda Career & Education</div>
+          <div class="text-[9px] sm:text-[10px] font-bold text-amber-700 truncate">Admission Guidance</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1.5 text-xs lg:text-sm font-bold">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100">Home</a>
+        <a href="institutions.html" class="px-3 py-1.5 rounded-lg bg-primary-soft-var text-primary-var">Colleges</a>
+        <a href="contact.html" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100">Contact</a>
+        <a href="https://wa.me/916207918335?text=Hello%20Nalanda%20Career%20%26%20Education%2C%20I%20want%20details%20about%20Aryaman%20Group%20colleges."
+           target="_blank"
+           class="px-3 py-1.5 rounded-lg bg-wa-var text-white hover:opacity-95 inline-flex items-center gap-1 transition">
+          <i class="bi bi-whatsapp"></i> WhatsApp
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="menuBtn" type="button" class="md:hidden p-1.5 rounded-md text-slate-700 hover:bg-slate-100" aria-label="Menu">
+        <i class="bi bi-list text-lg"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-3 py-2 space-y-1 text-xs font-bold">
+      <a href="index.html" class="block px-3 py-1.5 rounded-lg text-slate-700">Home</a>
+      <a href="institutions.html" class="block px-3 py-1.5 rounded-lg bg-primary-soft-var text-primary-var">Aryaman Group Colleges</a>
+      <a href="contact.html" class="block px-3 py-1.5 rounded-lg text-slate-700">Contact & Guidance</a>
+      <a href="mailto:shankars07542@gmail.com" class="block px-3 py-1.5 rounded-lg text-slate-500 font-medium">
+        <i class="bi bi-envelope mr-1"></i>shankars07542@gmail.com
+      </a>
+    </div>
+  </header>
+
+  <!-- Compact Group Banner -->
+  <section class="bg-gradient-to-br from-[#071d3a] via-[#0f3d7a] to-[#1d4ed8] text-white py-5 sm:py-8 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <nav class="text-[10px] sm:text-xs text-blue-200 mb-1.5 flex items-center gap-1.5">
+        <a href="index.html" class="hover:text-white">Home</a>
+        <i class="bi bi-chevron-right text-[8px]"></i>
+        <span class="text-amber-300 font-bold">Colleges</span>
+      </nav>
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <span class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 mb-1">
+            Affiliated by Health Dept. Govt. of Bihar, BNRC, AKU & BUHS Patna
+          </span>
+          <h1 class="text-lg sm:text-3xl font-extrabold leading-tight">
+            Aryaman Group of Institutions
+          </h1>
+          <p class="text-[11px] sm:text-xs text-blue-100 mt-0.5">
+            <i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>Head Office: Lachchu Bigha, Nagarnausa, Nalanda (Bihar) - 801305
+          </p>
+        </div>
+
+        <div class="bg-white/10 border border-white/15 rounded-xl px-3 py-2 text-[11px] shrink-0">
+          <div class="font-bold text-white">Director: Manjari Bhushan</div>
+          <div class="text-blue-200 text-[10px]">Secretary: Ranjeet Kumar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search & Filter Bar -->
+  <section class="max-w-7xl mx-auto px-3 sm:px-6 pt-4">
+    <div class="bg-white p-2.5 sm:p-3 rounded-2xl border border-slate-200 shadow-2xs flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
+      <div class="relative flex-1">
+        <i class="bi bi-search absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search college, course (Nursing, BCA, DMLT) or city..."
+          class="w-full pl-8 pr-3 py-1.5 sm:py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-blue-700"
+        />
+      </div>
+
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+        <button data-filter="all" class="filter-btn px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-primary-var text-white shrink-0">
+          All (6)
+        </button>
+        <button data-filter="nursing" class="filter-btn px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0">
+          Nursing & Paramedical
+        </button>
+        <button data-filter="management" class="filter-btn px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0">
+          IT & Management
+        </button>
+        <button data-filter="nalanda" class="filter-btn px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0">
+          Nalanda
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Colleges Grid -->
+  <main class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
+    <div id="collegesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5">
+      <!-- Cards rendered via JS -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden text-center py-10 bg-white rounded-2xl border border-slate-200">
+      <i class="bi bi-search text-2xl text-slate-400"></i>
+      <h3 class="text-xs sm:text-sm font-bold text-slate-800 mt-1.5">No matching college found</h3>
+      <button onclick="resetFilters()" class="mt-2.5 px-3.5 py-1.5 rounded-lg bg-primary-var text-white text-xs font-bold">
+        Show All Colleges
+      </button>
+    </div>
+  </main>
+
+  <!-- Compact Footer -->
+  <footer class="bg-primary-dark-var text-slate-300 text-xs py-6 px-3 sm:px-6 mt-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div class="space-y-1 max-w-sm">
+        <div class="text-white font-extrabold text-sm">Nalanda Career & Education</div>
+        <p class="text-[11px] text-slate-400 leading-relaxed">
+          Admission Guidance Office — Patna & Nalanda, Bihar. Direct support for college admissions.
+        </p>
+      </div>
+
+      <div class="space-y-1 text-[11px]">
+        <div class="text-white font-bold text-xs">Contact</div>
+        <p><i class="bi bi-telephone-fill mr-1 text-amber-400"></i>+91 6207918335</p>
+        <p><i class="bi bi-envelope-fill mr-1 text-amber-400"></i>shankars07542@gmail.com</p>
+        <p class="text-slate-400">Patna & Nalanda, Bihar</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto border-t border-slate-800 mt-4 pt-3 text-center text-[10px] text-slate-500">
+      © 2026 Nalanda Career & Education. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 p-1.5 flex gap-1.5 md:hidden z-50 shadow-md">
+    <a href="tel:+916207918335" class="flex-1 py-2 rounded-lg bg-primary-var text-white text-xs font-extrabold text-center">
+      <i class="bi bi-telephone-fill mr-1"></i> Call
+    </a>
+    <a href="https://wa.me/916207918335?text=Hello%20Nalanda%20Career%20%26%20Education%2C%20I%20want%20admission%20guidance."
+       target="_blank" class="flex-1 py-2 rounded-lg bg-wa-var text-white text-xs font-extrabold text-center">
+      <i class="bi bi-whatsapp mr-1"></i> WhatsApp
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // Root-folder images in nalanda-career-education/
+    const colleges = [
+      {
+        id: 'ashoka-nursing',
+        group: 'Aryaman Group of Institutions',
+        name: 'Ashoka Nursing & Paramedical College',
+        address: 'Lachchubigha, Nagarnausa, Nalanda - 801305',
+        city: 'nalanda',
+        category: 'nursing',
+        badge: 'Nursing & Paramedical',
+        creditCard: true,
+        image: 'ashoka-nursing.jpg',
+        courses: ['M.Sc. Nursing', 'B.Sc. Nursing', 'PB-B.Sc. Nursing', 'G.N.M.', 'A.N.M.']
+      },
+      {
+        id: 'raj-aryan-nursing',
+        group: 'Aryaman Group of Institutions',
+        name: 'Raj Aryan Nursing & Paramedical College',
+        address: 'Mohhadinpur, Ramghat, Nalanda - 801305',
+        city: 'nalanda',
+        category: 'nursing',
+        badge: 'Nursing & Paramedical',
+        creditCard: true,
+        image: 'raj-aryan-nursing.jpg',
+        courses: [
+          'B.Sc. Nursing', 'PB-B.Sc. Nursing', 'A.N.M.', 'Dresser (CMD)', 'D.M.L.T.',
+          'O.T. Assistant', 'Bachelor in Hospital Management', 'Bachelor in Physiotherapy (BPT)',
+          'Bachelor in Occupational Therapy (BOT)', 'Diploma in Sanitary Inspector',
+          'Diploma in Occupational Therapy', 'Diploma in Physiotherapy'
+        ]
+      },
+      {
+        id: 'ashoka-professional',
+        group: 'Aryaman Group of Institutions',
+        name: 'Ashoka College of Professional Studies',
+        address: 'Lachchubigha, Nagarnausa, Nalanda - 801305',
+        city: 'nalanda',
+        category: 'management',
+        badge: 'IT & Management',
+        creditCard: true,
+        image: 'ashoka-professional.jpg',
+        courses: ['B.B.A.', 'B.C.A.']
+      },
+      {
+        id: 'aryaman-higher-edu',
+        group: 'Aryaman Group of Institutions',
+        name: 'Aryaman Higher Education',
+        address: 'Arvind Marg, Lachchu Bigha, Nagarnausa, Nalanda - 801305',
+        city: 'nalanda',
+        category: 'nursing',
+        badge: 'Nursing Institute',
+        creditCard: false,
+        image: 'aryaman-higher-edu.jpg',
+        courses: ['A.N.M.']
+      },
+      {
+        id: 'aryaman-higher-studies',
+        group: 'Aryaman Group of Institutions',
+        name: 'Aryaman College of Higher Studies',
+        address: 'Bhagwanpur, Vaishali - 844114',
+        city: 'vaishali',
+        category: 'nursing',
+        badge: 'Nursing Institute',
+        creditCard: false,
+        image: 'aryaman-higher-studies.jpg',
+        courses: ['A.N.M.']
+      },
+      {
+        id: 'patna-it-management',
+        group: 'Partner Institution',
+        name: 'Patna IT and Management College',
+        address: 'Khusrupur, Patna, Bihar',
+        city: 'patna',
+        category: 'management',
+        badge: 'Management & IT',
+        creditCard: true,
+        image: 'patna-it-management.jpg',
+        courses: ['PGDM']
+      }
+    ];
+
+    const grid = document.getElementById('collegesGrid');
+    const emptyState = document.getElementById('emptyState');
+    const searchInput = document.getElementById('searchInput');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+
+    let currentFilter = 'all';
+
+    function renderColleges() {
+      const query = searchInput.value.trim().toLowerCase();
+
+      const filtered = colleges.filter(c => {
+        const matchesFilter =
+          currentFilter === 'all' ||
+          c.category === currentFilter ||
+          c.city === currentFilter;
+
+        const matchesSearch =
+          !query ||
+          c.name.toLowerCase().includes(query) ||
+          c.address.toLowerCase().includes(query) ||
+          c.courses.some(course => course.toLowerCase().includes(query));
+
+        return matchesFilter && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(college => {
+        const visibleCourses = college.courses.slice(0, 3);
+        const extraCount = college.courses.length - visibleCourses.length;
+        const waMsg = encodeURIComponent(`Hello Nalanda Career & Education, I want admission and fee details for ${college.name}.`);
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-2xs hover:shadow-md hover:border-blue-700 transition flex flex-col">
+            <!-- College Photo -->
+            <div class="relative h-32 sm:h-36 bg-gradient-to-br from-slate-800 to-blue-900 overflow-hidden">
+              <img src="${college.image}"
+                   alt="${college.name}"
+                   onerror="this.style.display='none'"
+                   class="w-full h-full object-cover" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent"></div>
+              <span class="absolute top-2 left-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-white/95 text-slate-900">
+                ${college.badge}
+              </span>
+              ${college.creditCard ? `
+                <span class="absolute top-2 right-2 text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-600 text-white">
+                  Credit Card
+                </span>
+              ` : ''}
+              <div class="absolute bottom-2 left-2.5 right-2.5 text-white text-[10px] sm:text-[11px] font-medium truncate">
+                <i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>${college.address}
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-3 sm:p-4 flex-1 flex flex-col">
+              <div class="text-[10px] font-extrabold uppercase tracking-wider text-primary-var">
+                ${college.group}
+              </div>
+              <h2 class="text-xs sm:text-sm font-extrabold text-slate-900 leading-snug mt-0.5">
+                ${college.name}
+              </h2>
+
+              <div class="mt-2.5 mb-3">
+                <div class="text-[10px] font-semibold text-slate-500 mb-1">
+                  Courses (${college.courses.length}):
+                </div>
+                <div class="flex flex-wrap gap-1">
+                  ${visibleCourses.map(course => `
+                    <span class="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-700">
+                      ${course}
+                    </span>
+                  `).join('')}
+                  ${extraCount > 0 ? `
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-md bg-primary-soft-var text-primary-var">
+                      +${extraCount} more
+                    </span>
+                  ` : ''}
+                </div>
+              </div>
+
+              <div class="mt-auto pt-2.5 border-t border-slate-100 flex items-center gap-1.5">
+                <a href="college-courses.html?college=${college.id}"
+                   class="flex-1 py-2 px-3 rounded-xl bg-primary-var text-white text-xs font-extrabold text-center hover:opacity-95 transition">
+                  View Courses <i class="bi bi-arrow-right ml-0.5"></i>
+                </a>
+                <a href="https://wa.me/916207918335?text=${waMsg}"
+                   target="_blank"
+                   title="Chat on WhatsApp"
+                   class="py-2 px-3 rounded-xl bg-wa-var text-white text-xs font-bold hover:opacity-95 transition">
+                  <i class="bi bi-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-primary-var', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.remove('bg-slate-100', 'text-slate-700');
+        btn.classList.add('bg-primary-var', 'text-white');
+        currentFilter = btn.dataset.filter;
+        renderColleges();
+      });
+    });
+
+    searchInput.addEventListener('input', renderColleges);
+
+    function resetFilters() {
+      searchInput.value = '';
+      filterBtns[0].click();
+    }
+
+    renderColleges();
+  </script>
+</body>
+</html>

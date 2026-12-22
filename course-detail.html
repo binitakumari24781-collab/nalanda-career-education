@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Details | Nalanda Career & Education</title>
+
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f3d7a;
+      --primary-dark: #071d3a;
+      --primary-soft: #e0ecff;
+      --accent: #f59e0b;
+      --whatsapp: #16a34a;
+      --bg-page: #eef2f7;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+    }
+
+    .bg-primary-var { background-color: var(--primary); }
+    .bg-primary-dark-var { background-color: var(--primary-dark); }
+    .bg-primary-soft-var { background-color: var(--primary-soft); }
+    .text-primary-var { color: var(--primary); }
+    .bg-wa-var { background-color: var(--whatsapp); }
+  </style>
+</head>
+<body class="pb-14 md:pb-0 antialiased">
+
+  <!-- Ultra-Compact Top Strip -->
+  <div class="bg-primary-dark-var text-slate-200 text-[10px] sm:text-xs py-1.5 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="truncate"><i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>Patna & Nalanda</span>
+        <a href="mailto:shankars07542@gmail.com" class="hidden sm:inline hover:text-amber-300">
+          <i class="bi bi-envelope-fill text-amber-400 mr-1"></i>shankars07542@gmail.com
+        </a>
+      </div>
+      <a href="tel:+916207918335" class="font-bold text-amber-300 shrink-0">
+        <i class="bi bi-telephone-fill mr-1"></i>+91 6207918335
+      </a>
+    </div>
+  </div>
+
+  <!-- Sleek Header -->
+  <header class="bg-white/95 backdrop-blur border-b border-slate-200/80 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-12 sm:h-14 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 min-w-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-br from-[#0f3d7a] to-[#2563eb] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0 shadow-sm">
+          NC
+        </div>
+        <div class="min-w-0">
+          <div class="font-extrabold text-xs sm:text-base text-primary-var truncate leading-tight">Nalanda Career & Education</div>
+          <div class="text-[9px] sm:text-[10px] font-bold text-amber-700 truncate">Admission Guidance</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1.5 text-xs lg:text-sm font-bold">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100">Home</a>
+        <a href="institutions.html" class="px-3 py-1.5 rounded-lg bg-primary-soft-var text-primary-var">Colleges</a>
+        <a href="contact.html" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100">Contact</a>
+        <a id="navWaBtn" href="https://wa.me/916207918335" target="_blank"
+           class="px-3 py-1.5 rounded-lg bg-wa-var text-white hover:opacity-95 inline-flex items-center gap-1 transition">
+          <i class="bi bi-whatsapp"></i> WhatsApp
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="menuBtn" type="button" class="md:hidden p-1.5 rounded-md text-slate-700 hover:bg-slate-100" aria-label="Menu">
+        <i class="bi bi-list text-lg"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-3 py-2 space-y-1 text-xs font-bold">
+      <a href="index.html" class="block px-3 py-1.5 rounded-lg text-slate-700">Home</a>
+      <a href="institutions.html" class="block px-3 py-1.5 rounded-lg bg-primary-soft-var text-primary-var">Aryaman Group Colleges</a>
+      <a href="contact.html" class="block px-3 py-1.5 rounded-lg text-slate-700">Contact & Guidance</a>
+      <a href="mailto:shankars07542@gmail.com" class="block px-3 py-1.5 rounded-lg text-slate-500 font-medium">
+        <i class="bi bi-envelope mr-1"></i>shankars07542@gmail.com
+      </a>
+    </div>
+  </header>
+
+  <!-- Course Header Banner -->
+  <section class="bg-gradient-to-br from-[#071d3a] via-[#0f3d7a] to-[#1d4ed8] text-white py-5 sm:py-8 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <nav class="text-[10px] sm:text-xs text-blue-200 mb-2 flex flex-wrap items-center gap-1.5">
+        <a href="index.html" class="hover:text-white">Home</a>
+        <i class="bi bi-chevron-right text-[8px]"></i>
+        <a href="institutions.html" class="hover:text-white">Colleges</a>
+        <i class="bi bi-chevron-right text-[8px]"></i>
+        <a id="breadcrumbCollegeLink" href="college-courses.html" class="hover:text-white">College</a>
+        <i class="bi bi-chevron-right text-[8px]"></i>
+        <span id="breadcrumbCourse" class="text-amber-300 font-bold">Course Details</span>
+      </nav>
+
+      <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+        <span id="courseCollegeBadge" class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950">
+          College Name
+        </span>
+        <span id="creditCardHeroBadge" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-white/15 text-blue-100 border border-white/20">
+          Admission Info
+        </span>
+      </div>
+
+      <h1 id="courseTitle" class="text-lg sm:text-3xl font-extrabold leading-tight">
+        Loading Course...
+      </h1>
+      <p id="courseLocation" class="text-[11px] sm:text-xs text-blue-100 mt-0.5">
+        <i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>Fetching location...
+      </p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
+    <div class="grid lg:grid-cols-12 gap-4 sm:gap-6 items-start">
+
+      <!-- Left Column: Specs & Overview -->
+      <div class="lg:col-span-8 space-y-3.5 sm:space-y-4">
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-2xs">
+            <div class="text-[10px] font-semibold text-slate-500">Duration</div>
+            <div id="specDuration" class="text-xs sm:text-sm font-extrabold text-slate-900 mt-0.5">-</div>
+          </div>
+
+          <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-2xs">
+            <div class="text-[10px] font-semibold text-slate-500">Age Limit</div>
+            <div id="specAge" class="text-xs sm:text-sm font-extrabold text-slate-900 mt-0.5">-</div>
+          </div>
+
+          <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-2xs col-span-2">
+            <div class="text-[10px] font-semibold text-slate-500">Eligibility</div>
+            <div id="specEligibility" class="text-xs sm:text-sm font-extrabold text-slate-900 mt-0.5">-</div>
+          </div>
+        </div>
+
+        <section class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs space-y-3">
+          <h2 class="text-sm sm:text-base font-extrabold text-slate-900">Course Overview & Career Scope</h2>
+          <p id="courseDescription" class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Loading course overview...
+          </p>
+
+          <div class="pt-3 border-t border-slate-100">
+            <h3 class="text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">Key Admission Highlights</h3>
+            <ul id="courseHighlights" class="space-y-1.5 text-xs sm:text-sm text-slate-700">
+              <!-- Highlights via JS -->
+            </ul>
+          </div>
+        </section>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <a id="backToCollegeBtn" href="college-courses.html"
+             class="inline-flex items-center gap-1 text-xs font-extrabold text-primary-var hover:underline">
+            <i class="bi bi-arrow-left"></i> Back to College Courses
+          </a>
+          <a href="institutions.html" class="text-xs font-semibold text-slate-600 hover:underline">
+            All Colleges
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Fee Guidance & Direct Contact -->
+      <div class="lg:col-span-4 space-y-3.5">
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs lg:sticky lg:top-20 space-y-3">
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-primary-var">
+              Fee & Admission Guidance
+            </div>
+            <h2 class="text-sm sm:text-base font-extrabold text-slate-900 mt-1">
+              Talk to Us for Exact Fee Details
+            </h2>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              For exact course fees, admission steps, documents, and current batch details, please contact <strong>Nalanda Career & Education</strong> directly on WhatsApp or Call.
+            </p>
+          </div>
+
+          <div id="creditCardBox" class="p-3 rounded-xl border text-xs">
+            <!-- Populated via JS -->
+          </div>
+
+          <div class="space-y-2 pt-1">
+            <a id="waInquiryBtn" href="https://wa.me/916207918335" target="_blank"
+               class="w-full py-2.5 px-4 rounded-xl bg-wa-var text-white text-xs sm:text-sm font-extrabold flex items-center justify-center gap-1.5 hover:opacity-95 transition">
+              <i class="bi bi-whatsapp text-sm"></i> Ask Fee on WhatsApp
+            </a>
+
+            <a href="tel:+916207918335"
+               class="w-full py-2.5 px-4 rounded-xl bg-primary-var text-white text-xs sm:text-sm font-extrabold flex items-center justify-center gap-1.5 hover:opacity-95 transition">
+              <i class="bi bi-telephone-fill text-xs"></i> Call +91 6207918335
+            </a>
+
+            <a href="contact.html"
+               class="w-full py-2 px-4 rounded-xl bg-slate-100 text-slate-800 text-xs font-bold flex items-center justify-center gap-1.5 hover:bg-slate-200 transition">
+              <i class="bi bi-chat-dots"></i> Inquiry Form & Email
+            </a>
+          </div>
+
+          <div class="text-[11px] text-slate-500 text-center pt-1 border-t border-slate-100">
+            Email: <a href="mailto:shankars07542@gmail.com" class="font-semibold text-slate-700 hover:underline">shankars07542@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Compact Footer -->
+  <footer class="bg-primary-dark-var text-slate-300 text-xs py-6 px-3 sm:px-6 mt-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div class="space-y-1 max-w-sm">
+        <div class="text-white font-extrabold text-sm">Nalanda Career & Education</div>
+        <p class="text-[11px] text-slate-400 leading-relaxed">
+          Admission Guidance Office — Patna & Nalanda, Bihar. Direct support for college admissions.
+        </p>
+      </div>
+
+      <div class="space-y-1 text-[11px]">
+        <div class="text-white font-bold text-xs">Contact</div>
+        <p><i class="bi bi-telephone-fill mr-1 text-amber-400"></i>+91 6207918335</p>
+        <p><i class="bi bi-envelope-fill mr-1 text-amber-400"></i>shankars07542@gmail.com</p>
+        <p class="text-slate-400">Patna & Nalanda, Bihar</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto border-t border-slate-800 mt-4 pt-3 text-center text-[10px] text-slate-500">
+      © 2026 Nalanda Career & Education. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 p-1.5 flex gap-1.5 md:hidden z-50 shadow-md">
+    <a href="tel:+916207918335" class="flex-1 py-2 rounded-lg bg-primary-var text-white text-xs font-extrabold text-center">
+      <i class="bi bi-telephone-fill mr-1"></i> Call
+    </a>
+    <a id="mobileWaBtn" href="https://wa.me/916207918335" target="_blank"
+       class="flex-1 py-2 rounded-lg bg-wa-var text-white text-xs font-extrabold text-center">
+      <i class="bi bi-whatsapp mr-1"></i> WhatsApp
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    const collegesMap = {
+      'ashoka-nursing': {
+        id: 'ashoka-nursing',
+        name: 'Ashoka Nursing & Paramedical College',
+        address: 'Lachchubigha, Nagarnausa, Nalanda - 801305'
+      },
+      'raj-aryan-nursing': {
+        id: 'raj-aryan-nursing',
+        name: 'Raj Aryan Nursing & Paramedical College',
+        address: 'Mohhadinpur, Ramghat, Nalanda - 801305'
+      },
+      'ashoka-professional': {
+        id: 'ashoka-professional',
+        name: 'Ashoka College of Professional Studies',
+        address: 'Lachchubigha, Nagarnausa, Nalanda - 801305'
+      },
+      'aryaman-higher-edu': {
+        id: 'aryaman-higher-edu',
+        name: 'Aryaman Higher Education',
+        address: 'Arvind Marg, Lachchu Bigha, Nagarnausa, Nalanda - 801305'
+      },
+      'aryaman-higher-studies': {
+        id: 'aryaman-higher-studies',
+        name: 'Aryaman College of Higher Studies',
+        address: 'Bhagwanpur, Vaishali - 844114'
+      },
+      'patna-it-management': {
+        id: 'patna-it-management',
+        name: 'Patna IT and Management College',
+        address: 'Khusrupur, Patna, Bihar'
+      }
+    };
+
+    const coursesMap = {
+      'anm': {
+        name: 'A.N.M. (Auxiliary Nursing & Midwifery)',
+        duration: '2 Years',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Intermediate (+2) with Any Stream',
+        creditCard: false,
+        description: 'A.N.M. is an entry-level nursing program designed to build foundational skills in maternal care, community health, and basic clinical support.',
+        highlights: [
+          'Entry-level nursing and healthcare foundation',
+          'Direct admission counseling through Nalanda Career & Education',
+          'Contact on WhatsApp or Call for fee and batch details'
+        ]
+      },
+      'gnm': {
+        name: 'G.N.M. (General Nursing & Midwifery)',
+        duration: '3 Years',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'Intermediate (+2) with Any Stream',
+        creditCard: true,
+        description: 'G.N.M. is a job-oriented nursing diploma program training students in clinical nursing care, hospital operations, and midwifery support.',
+        highlights: [
+          'Bihar Student Credit Card facility available for eligible candidates',
+          'Clinical nursing and hospital care training',
+          'Talk to our team on WhatsApp or Call for fee details'
+        ]
+      },
+      'pb-bsc-nursing': {
+        name: 'PB-B.Sc. Nursing (Post Basic B.Sc. Nursing)',
+        duration: '2 Years',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'Intermediate and GNM',
+        creditCard: false,
+        description: 'Post Basic B.Sc. Nursing helps GNM-qualified nurses upgrade their academic degree and expand healthcare opportunities.',
+        highlights: [
+          'For candidates holding GNM qualification',
+          'Degree upgrade path in nursing',
+          'Contact on WhatsApp or Call for fee and admission guidance'
+        ]
+      },
+      'bsc-nursing': {
+        name: 'B.Sc. Nursing',
+        duration: '4 Years',
+        ageLimit: 'Minimum 17 to 30 Years',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: true,
+        description: 'B.Sc. Nursing is a graduate-level professional nursing degree preparing candidates for hospital nursing and healthcare careers.',
+        highlights: [
+          'Bihar Student Credit Card facility available',
+          'Complete nursing curriculum with clinical exposure',
+          'Speak with us on WhatsApp or Call for complete fee details'
+        ]
+      },
+      'msc-nursing': {
+        name: 'M.Sc. Nursing',
+        duration: '2 Years',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'B.Sc. Nursing',
+        creditCard: false,
+        description: 'M.Sc. Nursing is a postgraduate nursing program focused on specialized clinical practice and healthcare leadership.',
+        highlights: [
+          'For B.Sc. Nursing graduates seeking specialization',
+          'Builds clinical depth and leadership skills',
+          'Contact on WhatsApp or Call for fee and seat availability'
+        ]
+      },
+      'dresser': {
+        name: 'Dresser / Certificate in Medical Dresser (CMD)',
+        duration: '1 Year',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Matric / Intermediate (Science with Biology, English)',
+        creditCard: false,
+        description: 'A practical medical dressing and wound-care training program preparing candidates to support hospitals and health centers.',
+        highlights: [
+          'Short-duration medical dressing and wound-care program',
+          'Practical hospital and clinic support skills',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'dmlt': {
+        name: 'D.M.L.T. (Diploma in Medical Laboratory Technology)',
+        duration: '2 Years',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Intermediate in Science with Biology (English)',
+        creditCard: false,
+        description: 'D.M.L.T. trains students in clinical pathology tests, sample handling, diagnostics, and laboratory operations.',
+        highlights: [
+          'Diagnostic laboratory and testing training',
+          'Relevant for hospitals and pathology labs',
+          'Contact on WhatsApp or Call for fee details'
+        ]
+      },
+      'ot-assistant': {
+        name: 'O.T. Assistant (Diploma in O.T. Assistant)',
+        duration: '2 Years',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Intermediate in Science with Biology (English)',
+        creditCard: true,
+        description: 'O.T. Assistant trains technicians in operation theatre readiness, sterilization, surgical equipment care, and surgical support.',
+        highlights: [
+          'Student Credit Card facility available',
+          'Operation theatre and surgical assistance training',
+          'Talk to us on WhatsApp or Call for fee structure'
+        ]
+      },
+      'diploma-physiotherapy': {
+        name: 'Diploma in Physiotherapy',
+        duration: '3 Years',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Intermediate Science with Biology',
+        creditCard: true,
+        description: 'Diploma in Physiotherapy focuses on physical rehabilitation and mobility recovery for patients with injuries or disabilities.',
+        highlights: [
+          'Student Credit Card facility available',
+          'Practical physical rehabilitation and therapy training',
+          'Contact on WhatsApp or Call for fee details'
+        ]
+      },
+      'diploma-occupational-therapy': {
+        name: 'Diploma in Occupational Therapy',
+        duration: '3 Years',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Intermediate Science with Biology',
+        creditCard: true,
+        description: 'Three-year diploma training students to help patients regain daily living abilities and functional independence.',
+        highlights: [
+          'Student Credit Card facility available',
+          'Focused on rehabilitation and daily functional recovery',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'sanitary-inspector': {
+        name: 'Diploma in Sanitary Inspector',
+        duration: '1–3 Years',
+        ageLimit: '17 to 30 Years',
+        eligibility: 'Intermediate with Science / Biology',
+        creditCard: false,
+        description: 'Trains candidates in public sanitation, hygiene monitoring, environmental health, and sanitary inspection standards.',
+        highlights: [
+          'Covers sanitation, hygiene, and public health standards',
+          'Applicable across health and institutional setups',
+          'Contact on WhatsApp or Call for fee details'
+        ]
+      },
+      'bpt': {
+        name: 'Bachelor in Physiotherapy (BPT)',
+        duration: '4 Years (+ 6 Months Internship)',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: true,
+        description: 'Bachelor in Physiotherapy is a degree program with clinical internship focused on physical rehabilitation and recovery.',
+        highlights: [
+          'Includes 6 months practical internship',
+          'Student Credit Card facility available',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'bot': {
+        name: 'Bachelor in Occupational Therapy (BOT)',
+        duration: '4 Years (+ 6 Months Internship)',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: true,
+        description: 'Bachelor in Occupational Therapy builds degree-level clinical and therapeutic skills for patient recovery and rehabilitation.',
+        highlights: [
+          'Includes 6 months practical internship',
+          'Student Credit Card facility available',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'bhm': {
+        name: 'Bachelor in Hospital Management',
+        duration: '3–4 Years (Internship Applicable)',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'Intermediate with Any Stream (English)',
+        creditCard: true,
+        description: 'Bachelor in Hospital Management prepares students for healthcare administration, hospital operations, and facility coordination.',
+        highlights: [
+          'Open to Intermediate students from any stream (English)',
+          'Student Credit Card facility available',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'bachelor-ophthalmology': {
+        name: 'Bachelor of Ophthalmology',
+        duration: '4 Years (+ 6 Months Internship)',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: false,
+        description: 'Specialized degree program in eye care diagnostics, vision assessment, and ophthalmic clinical support with internship.',
+        highlights: [
+          'Includes 6 months clinical internship',
+          'Focused on ophthalmic care and vision support',
+          'Contact on WhatsApp or Call for fee details'
+        ]
+      },
+      'bmlt': {
+        name: 'Bachelor in Medical Laboratory Technology',
+        duration: '3 Years (+ 1 Year Internship)',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: false,
+        description: 'Degree program in medical laboratory science covering clinical diagnostics, lab testing, and laboratory management.',
+        highlights: [
+          'Includes 1 year practical internship',
+          'Diagnostic and laboratory science training',
+          'Contact on WhatsApp or Call for fee details'
+        ]
+      },
+      'bba': {
+        name: 'B.B.A. (Bachelor of Business Administration)',
+        duration: '3 Years',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'Intermediate or Equivalent',
+        creditCard: true,
+        description: 'Undergraduate business management degree building foundational skills in business, management, and operations.',
+        highlights: [
+          'Student Credit Card facility available',
+          '3-year undergraduate management degree',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'bca': {
+        name: 'B.C.A. (Bachelor of Computer Applications)',
+        duration: '3 Years',
+        ageLimit: 'Minimum 17 Years',
+        eligibility: 'Intermediate or Equivalent',
+        creditCard: true,
+        description: 'Undergraduate degree in computer applications focused on software development, programming, and IT systems.',
+        highlights: [
+          'Student Credit Card facility available',
+          '3-year IT and computer applications degree',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      },
+      'pgdm': {
+        name: 'PGDM (Post Graduate Diploma in Management)',
+        duration: '2 Years',
+        ageLimit: 'As per Norms',
+        eligibility: 'Graduation',
+        creditCard: true,
+        description: 'Postgraduate management program focused on leadership, business strategy, and career readiness after graduation.',
+        highlights: [
+          'Student Credit Card support available',
+          'Focused on management skills and career growth',
+          'Talk to us on WhatsApp or Call for fee details'
+        ]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const college = collegesMap[params.get('college')] || collegesMap['ashoka-nursing'];
+    const course = coursesMap[params.get('course')] || coursesMap['bsc-nursing'];
+
+    document.title = `${course.name} | ${college.name}`;
+    document.getElementById('breadcrumbCollegeLink').href = `college-courses.html?college=${college.id}`;
+    document.getElementById('breadcrumbCollegeLink').textContent = college.name;
+    document.getElementById('breadcrumbCourse').textContent = course.name;
+    document.getElementById('backToCollegeBtn').href = `college-courses.html?college=${college.id}`;
+
+    document.getElementById('courseCollegeBadge').textContent = college.name;
+    document.getElementById('courseTitle').textContent = course.name;
+    document.getElementById('courseLocation').innerHTML = `<i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>${college.address}`;
+
+    document.getElementById('specDuration').textContent = course.duration;
+    document.getElementById('specAge').textContent = course.ageLimit;
+    document.getElementById('specEligibility').textContent = course.eligibility;
+    document.getElementById('courseDescription').textContent = course.description;
+
+    document.getElementById('courseHighlights').innerHTML = course.highlights.map(item => `
+      <li class="flex items-start gap-2">
+        <i class="bi bi-check-circle-fill text-emerald-600 mt-0.5 shrink-0"></i>
+        <span>${item}</span>
+      </li>
+    `).join('');
+
+    const creditCardBox = document.getElementById('creditCardBox');
+    const creditCardHeroBadge = document.getElementById('creditCardHeroBadge');
+
+    if (course.creditCard) {
+      creditCardHeroBadge.textContent = 'Student Credit Card Available';
+      creditCardBox.className = 'p-3 rounded-xl border border-emerald-200 bg-emerald-50 text-xs text-emerald-900';
+      creditCardBox.innerHTML = `
+        <div class="font-bold flex items-center gap-1.5">
+          <i class="bi bi-credit-card-2-front-fill text-emerald-700"></i> Bihar Student Credit Card Available
+        </div>
+        <p class="mt-1 text-[11px] text-emerald-800">
+          Eligible students can ask our guidance team for Student Credit Card and fee details.
+        </p>
+      `;
+    } else {
+      creditCardHeroBadge.textContent = 'Direct Guidance Available';
+      creditCardBox.className = 'p-3 rounded-xl border border-slate-200 bg-slate-50 text-xs text-slate-700';
+      creditCardBox.innerHTML = `
+        <div class="font-bold flex items-center gap-1.5">
+          <i class="bi bi-info-circle-fill text-primary-var"></i> Direct Admission Guidance
+        </div>
+        <p class="mt-1 text-[11px] text-slate-600">
+          Contact Nalanda Career & Education on WhatsApp or Call for fee and admission steps.
+        </p>
+      `;
+    }
+
+    const waText = encodeURIComponent(
+      `Hello Nalanda Career & Education, please share fee and admission details for ${course.name} at ${college.name}.`
+    );
+    const waHref = `https://wa.me/916207918335?text=${waText}`;
+    document.getElementById('waInquiryBtn').href = waHref;
+    document.getElementById('navWaBtn').href = waHref;
+    document.getElementById('mobileWaBtn').href = waHref;
+  </script>
+</body>
+</html>

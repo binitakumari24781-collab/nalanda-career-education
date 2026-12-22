@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Courses | Nalanda Career & Education</title>
+
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f3d7a;
+      --primary-dark: #071d3a;
+      --primary-soft: #e0ecff;
+      --accent: #f59e0b;
+      --whatsapp: #16a34a;
+      --bg-page: #eef2f7;
+      --surface: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+    }
+
+    .bg-primary-var { background-color: var(--primary); }
+    .bg-primary-dark-var { background-color: var(--primary-dark); }
+    .bg-primary-soft-var { background-color: var(--primary-soft); }
+    .text-primary-var { color: var(--primary); }
+    .bg-wa-var { background-color: var(--whatsapp); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="pb-14 md:pb-0 antialiased">
+
+  <!-- Ultra-Compact Top Strip -->
+  <div class="bg-primary-dark-var text-slate-200 text-[10px] sm:text-xs py-1.5 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="truncate"><i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>Patna & Nalanda</span>
+        <a href="mailto:shankars07542@gmail.com" class="hidden sm:inline hover:text-amber-300">
+          <i class="bi bi-envelope-fill text-amber-400 mr-1"></i>shankars07542@gmail.com
+        </a>
+      </div>
+      <a href="tel:+916207918335" class="font-bold text-amber-300 shrink-0">
+        <i class="bi bi-telephone-fill mr-1"></i>+91 6207918335
+      </a>
+    </div>
+  </div>
+
+  <!-- Sleek Header -->
+  <header class="bg-white/95 backdrop-blur border-b border-slate-200/80 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-12 sm:h-14 flex items-center justify-between gap-2">
+      <a href="index.html" class="flex items-center gap-2 min-w-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-br from-[#0f3d7a] to-[#2563eb] text-white font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0 shadow-sm">
+          NC
+        </div>
+        <div class="min-w-0">
+          <div class="font-extrabold text-xs sm:text-base text-primary-var truncate leading-tight">Nalanda Career & Education</div>
+          <div class="text-[9px] sm:text-[10px] font-bold text-amber-700 truncate">Admission Guidance</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1.5 text-xs lg:text-sm font-bold">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100">Home</a>
+        <a href="institutions.html" class="px-3 py-1.5 rounded-lg bg-primary-soft-var text-primary-var">Colleges</a>
+        <a href="contact.html" class="px-3 py-1.5 rounded-lg text-slate-700 hover:bg-slate-100">Contact</a>
+        <a id="navWaBtn" href="https://wa.me/916207918335" target="_blank"
+           class="px-3 py-1.5 rounded-lg bg-wa-var text-white hover:opacity-95 inline-flex items-center gap-1 transition">
+          <i class="bi bi-whatsapp"></i> WhatsApp
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="menuBtn" type="button" class="md:hidden p-1.5 rounded-md text-slate-700 hover:bg-slate-100" aria-label="Menu">
+        <i class="bi bi-list text-lg"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-3 py-2 space-y-1 text-xs font-bold">
+      <a href="index.html" class="block px-3 py-1.5 rounded-lg text-slate-700">Home</a>
+      <a href="institutions.html" class="block px-3 py-1.5 rounded-lg bg-primary-soft-var text-primary-var">Aryaman Group Colleges</a>
+      <a href="contact.html" class="block px-3 py-1.5 rounded-lg text-slate-700">Contact & Guidance</a>
+      <a href="mailto:shankars07542@gmail.com" class="block px-3 py-1.5 rounded-lg text-slate-500 font-medium">
+        <i class="bi bi-envelope mr-1"></i>shankars07542@gmail.com
+      </a>
+    </div>
+  </header>
+
+  <!-- College Hero Banner -->
+  <section class="bg-gradient-to-br from-[#071d3a] via-[#0f3d7a] to-[#1d4ed8] text-white py-5 sm:py-8 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <nav class="text-[10px] sm:text-xs text-blue-200 mb-2 flex flex-wrap items-center gap-1.5">
+        <a href="index.html" class="hover:text-white">Home</a>
+        <i class="bi bi-chevron-right text-[8px]"></i>
+        <a href="institutions.html" class="hover:text-white">Colleges</a>
+        <i class="bi bi-chevron-right text-[8px]"></i>
+        <span id="breadcrumbCollege" class="text-amber-300 font-bold">Courses</span>
+      </nav>
+
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div>
+          <span id="collegeGroupBadge" class="inline-block text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 mb-1">
+            Aryaman Group of Institutions
+          </span>
+          <h1 id="collegeTitle" class="text-lg sm:text-3xl font-extrabold leading-tight">
+            Loading College...
+          </h1>
+          <p id="collegeAddress" class="text-[11px] sm:text-xs text-blue-100 mt-0.5">
+            <i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>Fetching address...
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 shrink-0">
+          <a id="collegeWaLink" href="https://wa.me/916207918335" target="_blank"
+             class="px-3.5 py-2 rounded-xl bg-wa-var text-white text-xs font-extrabold hover:opacity-95 inline-flex items-center gap-1.5">
+            <i class="bi bi-whatsapp"></i> Enquire on WhatsApp
+          </a>
+          <a href="tel:+916207918335"
+             class="px-3.5 py-2 rounded-xl bg-white/15 border border-white/25 text-white text-xs font-bold hover:bg-white/25 inline-flex items-center gap-1.5">
+            <i class="bi bi-telephone-fill"></i> Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- College Switcher Strip -->
+  <section class="max-w-7xl mx-auto px-3 sm:px-6 pt-4">
+    <div class="bg-white p-2.5 rounded-2xl border border-slate-200 shadow-2xs">
+      <div class="text-[10px] font-bold text-slate-500 px-1 mb-1">Switch College:</div>
+      <div id="collegeSwitcher" class="flex gap-1.5 overflow-x-auto no-scrollbar">
+        <!-- Switcher pills via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Grid -->
+  <main class="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+      <div>
+        <h2 class="text-sm sm:text-lg font-extrabold text-slate-900">
+          Courses Offered (<span id="courseCount">0</span>)
+        </h2>
+        <p class="text-[11px] sm:text-xs text-slate-500">Tap any course for full eligibility details or talk on WhatsApp for fees.</p>
+      </div>
+      <a href="institutions.html" class="text-xs font-extrabold text-primary-var hover:underline">
+        <i class="bi bi-arrow-left mr-1"></i>All Colleges
+      </a>
+    </div>
+
+    <div id="coursesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+      <!-- Course cards rendered via JS -->
+    </div>
+  </main>
+
+  <!-- Compact Footer -->
+  <footer class="bg-primary-dark-var text-slate-300 text-xs py-6 px-3 sm:px-6 mt-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between gap-4">
+      <div class="space-y-1 max-w-sm">
+        <div class="text-white font-extrabold text-sm">Nalanda Career & Education</div>
+        <p class="text-[11px] text-slate-400 leading-relaxed">
+          Admission Guidance Office — Patna & Nalanda, Bihar. Direct support for college admissions.
+        </p>
+      </div>
+
+      <div class="space-y-1 text-[11px]">
+        <div class="text-white font-bold text-xs">Contact</div>
+        <p><i class="bi bi-telephone-fill mr-1 text-amber-400"></i>+91 6207918335</p>
+        <p><i class="bi bi-envelope-fill mr-1 text-amber-400"></i>shankars07542@gmail.com</p>
+        <p class="text-slate-400">Patna & Nalanda, Bihar</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto border-t border-slate-800 mt-4 pt-3 text-center text-[10px] text-slate-500">
+      © 2026 Nalanda Career & Education. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Action Bar -->
+  <div class="fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 p-1.5 flex gap-1.5 md:hidden z-50 shadow-md">
+    <a href="tel:+916207918335" class="flex-1 py-2 rounded-lg bg-primary-var text-white text-xs font-extrabold text-center">
+      <i class="bi bi-telephone-fill mr-1"></i> Call
+    </a>
+    <a id="mobileWaBtn" href="https://wa.me/916207918335" target="_blank"
+       class="flex-1 py-2 rounded-lg bg-wa-var text-white text-xs font-extrabold text-center">
+      <i class="bi bi-whatsapp mr-1"></i> WhatsApp
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    const courseCatalog = {
+      'anm': {
+        name: 'A.N.M. (Auxiliary Nursing & Midwifery)',
+        duration: '2 Years',
+        eligibility: 'Intermediate (+2) with Any Stream',
+        creditCard: false,
+        summary: 'Entry-level nursing and community healthcare program focused on maternal and primary healthcare support.'
+      },
+      'gnm': {
+        name: 'G.N.M. (General Nursing & Midwifery)',
+        duration: '3 Years',
+        eligibility: 'Intermediate (+2) with Any Stream',
+        creditCard: true,
+        summary: 'Job-oriented diploma program training students in clinical nursing care, patient support, and midwifery.'
+      },
+      'pb-bsc-nursing': {
+        name: 'PB-B.Sc. Nursing (Post Basic B.Sc. Nursing)',
+        duration: '2 Years',
+        eligibility: 'Intermediate and GNM',
+        creditCard: false,
+        summary: 'Degree upgrade program for GNM nursing professionals seeking advanced clinical and healthcare roles.'
+      },
+      'bsc-nursing': {
+        name: 'B.Sc. Nursing',
+        duration: '4 Years',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: true,
+        summary: 'Graduate-level professional nursing degree preparing candidates for hospital nursing and healthcare careers.'
+      },
+      'msc-nursing': {
+        name: 'M.Sc. Nursing',
+        duration: '2 Years',
+        eligibility: 'B.Sc. Nursing',
+        creditCard: false,
+        summary: 'Postgraduate nursing program specializing in advanced clinical practice and healthcare leadership.'
+      },
+      'dresser': {
+        name: 'Dresser / Certificate in Medical Dresser (CMD)',
+        duration: '1 Year',
+        eligibility: 'Matric / Intermediate (Science with Biology, English)',
+        creditCard: false,
+        summary: 'Practical medical dressing and wound-care training program suited for hospitals and healthcare centers.'
+      },
+      'dmlt': {
+        name: 'D.M.L.T. (Diploma in Medical Laboratory Technology)',
+        duration: '2 Years',
+        eligibility: 'Intermediate in Science with Biology (English)',
+        creditCard: false,
+        summary: 'Laboratory diagnostics diploma covering clinical pathology tests, sample analysis, and lab operations.'
+      },
+      'ot-assistant': {
+        name: 'O.T. Assistant (Diploma in O.T. Assistant)',
+        duration: '2 Years',
+        eligibility: 'Intermediate in Science with Biology (English)',
+        creditCard: true,
+        summary: 'Operation theatre technical training covering surgical sterilization, equipment readiness, and surgical assistance.'
+      },
+      'diploma-physiotherapy': {
+        name: 'Diploma in Physiotherapy',
+        duration: '3 Years',
+        eligibility: 'Intermediate Science with Biology',
+        creditCard: true,
+        summary: 'Diploma program in physical rehabilitation and mobility recovery for patients with injuries or disabilities.'
+      },
+      'diploma-occupational-therapy': {
+        name: 'Diploma in Occupational Therapy',
+        duration: '3 Years',
+        eligibility: 'Intermediate Science with Biology',
+        creditCard: true,
+        summary: 'Three-year diploma training students to help patients regain daily living and functional independence.'
+      },
+      'sanitary-inspector': {
+        name: 'Diploma in Sanitary Inspector',
+        duration: '1–3 Years',
+        eligibility: 'Intermediate with Science / Biology',
+        creditCard: false,
+        summary: 'Public health, sanitation, and hygiene inspection training for municipal, health, and institutional roles.'
+      },
+      'bpt': {
+        name: 'Bachelor in Physiotherapy (BPT)',
+        duration: '4 Years (+ 6 Months Internship)',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: true,
+        summary: 'Bachelor degree in physiotherapy and rehabilitation with clinical training and internship.'
+      },
+      'bot': {
+        name: 'Bachelor in Occupational Therapy (BOT)',
+        duration: '4 Years (+ 6 Months Internship)',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: true,
+        summary: 'Bachelor degree in occupational therapy focused on therapeutic recovery, rehabilitation, and clinical practice.'
+      },
+      'bhm': {
+        name: 'Bachelor in Hospital Management',
+        duration: '3–4 Years (Internship Applicable)',
+        eligibility: 'Intermediate with Any Stream (English)',
+        creditCard: true,
+        summary: 'Management degree covering hospital operations, healthcare administration, and medical facility coordination.'
+      },
+      'bachelor-ophthalmology': {
+        name: 'Bachelor of Ophthalmology',
+        duration: '4 Years (+ 6 Months Internship)',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: false,
+        summary: 'Specialized bachelor program in eye care, vision testing, and clinical ophthalmic support.'
+      },
+      'bmlt': {
+        name: 'Bachelor in Medical Laboratory Technology',
+        duration: '3 Years (+ 1 Year Internship)',
+        eligibility: 'I.Sc. (Biology)',
+        creditCard: false,
+        summary: 'Degree program in advanced medical laboratory science, diagnostics, and clinical lab management.'
+      },
+      'bba': {
+        name: 'B.B.A. (Bachelor of Business Administration)',
+        duration: '3 Years',
+        eligibility: 'Intermediate or Equivalent',
+        creditCard: true,
+        summary: 'Undergraduate business management degree building core business, operations, and leadership skills.'
+      },
+      'bca': {
+        name: 'B.C.A. (Bachelor of Computer Applications)',
+        duration: '3 Years',
+        eligibility: 'Intermediate or Equivalent',
+        creditCard: true,
+        summary: 'Undergraduate computer applications degree covering software development, data handling, and IT systems.'
+      },
+      'pgdm': {
+        name: 'PGDM (Post Graduate Diploma in Management)',
+        duration: '2 Years',
+        eligibility: 'Graduation',
+        creditCard: true,
+        summary: 'Postgraduate management program focused on corporate skills, industry readiness, and career growth.'
+      }
+    };
+
+    const collegesData = {
+      'ashoka-nursing': {
+        id: 'ashoka-nursing',
+        group: 'Aryaman Group of Institutions',
+        name: 'Ashoka Nursing & Paramedical College',
+        address: 'Lachchubigha, Nagarnausa, Nalanda - 801305',
+        courseIds: ['msc-nursing', 'bsc-nursing', 'pb-bsc-nursing', 'gnm', 'anm']
+      },
+      'raj-aryan-nursing': {
+        id: 'raj-aryan-nursing',
+        group: 'Aryaman Group of Institutions',
+        name: 'Raj Aryan Nursing & Paramedical College',
+        address: 'Mohhadinpur, Ramghat, Nalanda - 801305',
+        courseIds: [
+          'bsc-nursing', 'pb-bsc-nursing', 'anm', 'dresser', 'dmlt', 'ot-assistant',
+          'bhm', 'bpt', 'bot', 'sanitary-inspector', 'diploma-occupational-therapy', 'diploma-physiotherapy'
+        ]
+      },
+      'ashoka-professional': {
+        id: 'ashoka-professional',
+        group: 'Aryaman Group of Institutions',
+        name: 'Ashoka College of Professional Studies',
+        address: 'Lachchubigha, Nagarnausa, Nalanda - 801305',
+        courseIds: ['bba', 'bca']
+      },
+      'aryaman-higher-edu': {
+        id: 'aryaman-higher-edu',
+        group: 'Aryaman Group of Institutions',
+        name: 'Aryaman Higher Education',
+        address: 'Arvind Marg, Lachchu Bigha, Nagarnausa, Nalanda - 801305',
+        courseIds: ['anm']
+      },
+      'aryaman-higher-studies': {
+        id: 'aryaman-higher-studies',
+        group: 'Aryaman Group of Institutions',
+        name: 'Aryaman College of Higher Studies',
+        address: 'Bhagwanpur, Vaishali - 844114',
+        courseIds: ['anm']
+      },
+      'patna-it-management': {
+        id: 'patna-it-management',
+        group: 'Partner Institution',
+        name: 'Patna IT and Management College',
+        address: 'Khusrupur, Patna, Bihar',
+        courseIds: ['pgdm']
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const selectedCollegeId = collegesData[params.get('college')] ? params.get('college') : 'ashoka-nursing';
+    const college = collegesData[selectedCollegeId];
+
+    document.title = `${college.name} Courses | Nalanda Career & Education`;
+    document.getElementById('breadcrumbCollege').textContent = college.name;
+    document.getElementById('collegeGroupBadge').textContent = college.group;
+    document.getElementById('collegeTitle').textContent = college.name;
+    document.getElementById('collegeAddress').innerHTML = `<i class="bi bi-geo-alt-fill text-amber-400 mr-1"></i>${college.address}`;
+
+    const collegeWaUrl = `https://wa.me/916207918335?text=${encodeURIComponent(`Hello Nalanda Career & Education, I want admission and fee details for ${college.name}.`)}`;
+    document.getElementById('collegeWaLink').href = collegeWaUrl;
+    document.getElementById('navWaBtn').href = collegeWaUrl;
+    document.getElementById('mobileWaBtn').href = collegeWaUrl;
+
+    // Render Switcher Pills
+    document.getElementById('collegeSwitcher').innerHTML = Object.values(collegesData).map(c => {
+      const isActive = c.id === college.id;
+      return `
+        <a href="college-courses.html?college=${c.id}"
+           class="px-2.5 py-1 rounded-lg text-[11px] font-bold shrink-0 transition ${
+             isActive
+               ? 'bg-primary-var text-white'
+               : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+           }">
+          ${c.name}
+        </a>
+      `;
+    }).join('');
+
+    // Render Courses
+    document.getElementById('courseCount').textContent = college.courseIds.length;
+    document.getElementById('coursesGrid').innerHTML = college.courseIds.map(cid => {
+      const course = courseCatalog[cid];
+      if (!course) return '';
+
+      const detailUrl = `course-detail.html?college=${college.id}&course=${cid}`;
+      const waCourseMsg = encodeURIComponent(`Hello Sir, please share fee and admission details for ${course.name} at ${college.name}.`);
+
+      return `
+        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-2xs hover:shadow-md hover:border-blue-700 transition flex flex-col">
+          <div class="flex items-start justify-between gap-2">
+            <h3 class="text-xs sm:text-sm font-extrabold text-slate-900 leading-snug">
+              ${course.name}
+            </h3>
+            ${course.creditCard
+              ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0">
+                   Credit Card
+                 </span>`
+              : `<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 shrink-0">
+                   Admission Open
+                 </span>`
+            }
+          </div>
+
+          <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5 line-clamp-2">
+            ${course.summary}
+          </p>
+
+          <div class="grid grid-cols-2 gap-2 mt-3 pt-2.5 border-t border-slate-100 text-[11px]">
+            <div>
+              <span class="text-slate-400 block text-[10px]">Duration</span>
+              <span class="font-bold text-slate-800">${course.duration}</span>
+            </div>
+            <div>
+              <span class="text-slate-400 block text-[10px]">Eligibility</span>
+              <span class="font-bold text-slate-800">${course.eligibility}</span>
+            </div>
+          </div>
+
+          <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-1.5">
+            <a href="https://wa.me/916207918335?text=${waCourseMsg}" target="_blank"
+               class="py-1.5 px-2.5 rounded-xl bg-wa-var text-white text-[11px] font-bold hover:opacity-95 inline-flex items-center gap-1">
+              <i class="bi bi-whatsapp"></i> Ask Fee
+            </a>
+            <a href="${detailUrl}"
+               class="flex-1 py-1.5 px-3 rounded-xl bg-primary-var text-white text-xs font-extrabold text-center hover:opacity-95">
+              View Details <i class="bi bi-arrow-right ml-0.5"></i>
+            </a>
+          </div>
+        </div>
+      `;
+    }).join('');
+  </script>
+</body>
+</html>
