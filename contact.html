@@ -336,17 +336,22 @@
       const creditCard = document.getElementById('creditCardSelect').value;
       const note = document.getElementById('studentNote').value.trim();
 
-      let message = `Hello Nalanda Career & Education,%0A` +
-        `I want admission and fee guidance.%0A%0A` +
-        `*Name:* ${encodeURIComponent(name)}%0A` +
-        `*Mobile:* ${encodeURIComponent(phone)}%0A` +
-        `*College:* ${encodeURIComponent(college)}%0A` +
-        `*Course:* ${encodeURIComponent(course)}%0A` +
-        `*Qualification:* ${encodeURIComponent(qualification)}%0A` +
-        `*Student Credit Card:* ${encodeURIComponent(creditCard)}`;
+            let message = `Hello Nalanda Career & Education,\n` +
+        `I want admission and fee guidance.\n\n` +
+        `*Name:* ${name}\n` +
+        `*Mobile:* ${phone}\n` +
+        `*College:* ${college}\n` +
+        `*Course:* ${course}\n` +
+        `*Qualification:* ${qualification}\n` +
+        `*Student Credit Card:* ${creditCard}`;
 
       if (note) {
-        message += `%0A*Query:* ${encodeURIComponent(note)}`;
+        message += `\n*Query:* ${note}`;
+      }
+
+      const encodedMessage = encodeURIComponent(message);
+      window.open(`https://wa.me/916207918335?text=${encodedMessage}`, '_blank');
+
       }
 
       window.open(`https://wa.me/916207918335?text=${message}`, '_blank');
